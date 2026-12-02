@@ -1,0 +1,44 @@
+# --- GİZLİ ANAHTARLAR VE OTURUM VERİLERİ (KESİNLİKLE YÜKLENMEZ) ---
+.env
+.env.*
+!.env.example
+cookies.txt
+*cookies*.txt
+client_secret*.json
+credentials.json
+*.pem
+*.key
+
+# --- VİDEO ÖNBELLEĞİ, KARELER VE MEDYA DOSYALARI ---
+proxy_cache/
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.mp3
+*.wav
+
+# --- OLUŞTURULAN ANALİZ RAPORLARI ---
+output_*.md
+kurgu_raporu_*.md
+rapor_*.md
+
+# --- PYTHON SANAL ORTAMI VE DERLEME ÇIKTILARI ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.spec
+
+# --- HARİCİ ARAÇLAR VE EDİTÖR DOSYALARI ---
+ffmpeg.exe
+ffprobe.exe
+yt-dlp.exe
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
